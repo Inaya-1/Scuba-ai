@@ -6,7 +6,6 @@ For recreational divers who want a second pair of eyes on their gauges, the mari
 
 A vision AI diving buddy built for the Gemini Live Agent Challenge. Camera pictures and your voice go in; spoken and on screen guidance comes out (gauge readings and warnings, names of marine life, and directions from a photo of a dive site map), and the diver still makes every decision using real dive instruments, because this is a prototype.
 
-🌐 **Live App:** [scuba-ai.uc.r.appspot.com](https://scuba-ai.uc.r.appspot.com/)
 🏆 **Hackathon:** [Gemini Live Agent Challenge](https://geminiliveagentchallenge.devpost.com/) — [Project Page](https://devpost.com/software/scuba-ai/)
 
 ![Live AI](https://img.shields.io/badge/Gemini_Live-Native_Audio-4285F4?logo=google&logoColor=white)
@@ -18,7 +17,7 @@ A vision AI diving buddy built for the Gemini Live Agent Challenge. Camera pictu
 
 ## 🎯 What It Does
 
-Scuba.ai is a web app for a phone in a waterproof housing. It captures live camera frames underwater, runs them through **three specialized AI agents** in parallel, and returns prioritized guidance overlaid on a heads-up display. The diver can also **speak directly to Scoobi** (the AI buddy) via always-on voice for hands-free interaction.
+Scuba.ai is a web app built to run in a waterproof housing. It captures live camera frames underwater, runs them through **three specialized AI agents** in parallel, and returns prioritized guidance overlaid on a heads-up display. The diver can also **speak directly to Scoobi** (the AI buddy) via always-on voice for hands-free interaction.
 
 ### Demo
 
